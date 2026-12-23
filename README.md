@@ -1,16 +1,14 @@
-## Hi there 👋
+# Xin chào, mình là sinh viên CNTT - UTC
 
-<!--
-**bien16620-utc/bien16620-utc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Trường:** Trường Đại học Giao thông Vận tải (UTC)
+- **Ngành:** Công nghệ thông tin (năm 1)
+- **Định hướng:** Quản trị mạng & An toàn thông tin (SOC Analyst)
 
-Here are some ideas to get you started:
+## Kỹ năng đang học
+- Lập trình C, thuật toán & lưu đồ (Flowgorithm)
+- Ảo hóa & mạng cơ bản (VMware, VirtualBox, Linux Ubuntu)
+- Chẩn đoán mạng (`ipconfig`, `ping`, `tracert`, `nslookup`)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mục tiêu
+- Hoàn thành tốt kiến thức nền tảng năm 1–2
+- Ôn tập và thi chứng chỉ **Cisco CCNA (200-301)** trong lộ trình 4 năm
