@@ -1,5 +1,7 @@
 # Xin chào, mình là Trần Đức Biền 👋
 
+[Xem website cá nhân và thử mô phỏng mạng LAN](https://bien16620-utc.github.io/)
+
 **Sinh viên năm nhất ngành Công nghệ thông tin · Trường Đại học Giao thông vận tải (UTC)**
 
 Mình đang học về quản trị mạng và an toàn thông tin. Mục tiêu của mình là trở thành **SOC Analyst**, người theo dõi cảnh báo, phân tích dấu hiệu bất thường và hỗ trợ xử lý sự cố bảo mật.
